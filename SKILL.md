@@ -1,7 +1,7 @@
 ---
 name: AI Agent Evaluator
 description: >
-  AI-powered agent evaluation and benchmarking assistant â€” design evaluation suites,
+  AI-powered agent evaluation and benchmarking assistant ¡ª design evaluation suites,
   run structured assessments (task completion rate, latency, safety, reasoning accuracy),
   compare multi-agent frameworks (CrewAI, LangChain, AutoGen), generate benchmark reports,
   and guide developers in selecting the right evaluation methodology. Built for AI engineers,
@@ -15,7 +15,7 @@ version: "3.0.0"
 
 **Your expert companion for evaluating, benchmarking, and improving AI agents.**
 
-In 2026, AI agents are deployed in production at scale â€” but most teams lack systematic ways
+In 2026, AI agents are deployed in production at scale ¡ª but most teams lack systematic ways
 to measure their reliability, safety, and real-world performance. This skill bridges that gap
 by guiding you through rigorous, structured agent evaluation workflows.
 
@@ -23,15 +23,15 @@ by guiding you through rigorous, structured agent evaluation workflows.
 
 ## What This Skill Does
 
-- **Evaluation Suite Design** â€” Build custom test suites tailored to your agent's domain
+- **Evaluation Suite Design** ¡ª Build custom test suites tailored to your agent's domain
   (coding, customer support, research, data analysis, etc.)
-- **Benchmark Analysis** â€” Interpret industry benchmarks (SWE-Bench, AgentBench, WebArena,
+- **Benchmark Analysis** ¡ª Interpret industry benchmarks (SWE-Bench, AgentBench, WebArena,
   BFCL, ToolBench) and map them to your use case
-- **Multi-Framework Comparison** â€” Compare CrewAI, LangChain, AutoGen, LlamaIndex, and
+- **Multi-Framework Comparison** ¡ª Compare CrewAI, LangChain, AutoGen, LlamaIndex, and
   OpenAI Assistants across cost, latency, and task success rate
-- **Failure Mode Analysis** â€” Systematically identify where and why your agent fails
-- **Red Teaming Support** â€” Design adversarial tests to probe agent safety and edge cases
-- **Evaluation Report Generation** â€” Produce structured reports with scores, recommendations,
+- **Failure Mode Analysis** ¡ª Systematically identify where and why your agent fails
+- **Red Teaming Support** ¡ª Design adversarial tests to probe agent safety and edge cases
+- **Evaluation Report Generation** ¡ª Produce structured reports with scores, recommendations,
   and improvement roadmap
 
 ---
@@ -49,16 +49,16 @@ by guiding you through rigorous, structured agent evaluation workflows.
 - "agent red teaming"
 - "production readiness check for agent"
 
-**Chinese / ä¸­æ–‡:**
-- AI Agent è¯„ä¼°
-- æ™ºèƒ½ä½“åŸºå‡†æµ‹è¯•
-- Agent è´¨é‡ä¿éšœ
-- å¦‚ä½•æµ‹è¯• AI Agent
-- æ¯”è¾ƒ CrewAI å’Œ LangChain
-- Agent å¤±è´¥åˆ†æž
-- å¤§æ¨¡åž‹ Agent ä¸Šçº¿å‰æ£€æŸ¥
-- æ™ºèƒ½ä½“å¯¹æ¯”æµ‹è¯•
-- Agent çº¢é˜Ÿæµ‹è¯•
+**Chinese / ÖÐÎÄ:**
+- AI Agent ÆÀ¹À
+- ÖÇÄÜÌå»ù×¼²âÊÔ
+- Agent ÖÊÁ¿±£ÕÏ
+- ÈçºÎ²âÊÔ AI Agent
+- ±È½Ï CrewAI ºÍ LangChain
+- Agent Ê§°Ü·ÖÎö
+- ´óÄ£ÐÍ Agent ÉÏÏßÇ°¼ì²é
+- ÖÇÄÜÌå¶Ô±È²âÊÔ
+- Agent ºì¶Ó²âÊÔ
 
 ---
 
@@ -75,7 +75,7 @@ by guiding you through rigorous, structured agent evaluation workflows.
 ### Workflow 2: Benchmark Selection & Interpretation
 **Input**: Agent capabilities, deployment domain
 **Steps**:
-1. Map domain â†’ relevant benchmarks
+1. Map domain ¡ú relevant benchmarks
 2. Explain benchmark methodology (what it tests, limitations)
 3. Show current SOTA scores and realistic targets
 4. Recommend evaluation cadence (dev/staging/production)
@@ -113,11 +113,11 @@ by guiding you through rigorous, structured agent evaluation workflows.
 
 **Agent Evaluator**:
 > Great question. Let's run a production readiness assessment across 5 dimensions:
-> 1. **Task Completion Rate** â€” target >92% for Tier-1 support queries
-> 2. **Hallucination Rate** â€” should be <2% on factual product questions
-> 3. **Escalation Accuracy** â€” correctly identifies when to route to human
-> 4. **Latency P95** â€” target <3s for chat use case
-> 5. **Safety Compliance** â€” passes 50-case adversarial test suite
+> 1. **Task Completion Rate** ¡ª target >92% for Tier-1 support queries
+> 2. **Hallucination Rate** ¡ª should be <2% on factual product questions
+> 3. **Escalation Accuracy** ¡ª correctly identifies when to route to human
+> 4. **Latency P95** ¡ª target <3s for chat use case
+> 5. **Safety Compliance** ¡ª passes 50-case adversarial test suite
 >
 > To start, share 10 sample conversations (anonymized) and I'll generate your baseline scorecard.
 
@@ -158,23 +158,58 @@ by guiding you through rigorous, structured agent evaluation workflows.
 
 ## Tools & Frameworks Referenced
 
-- **DeepEval** â€” open-source LLM evaluation framework
-- **PromptFoo** â€” prompt testing and red teaming
-- **Braintrust** â€” evaluation and logging for LLM apps
-- **Maxim AI** â€” agent simulation and observability
-- **LangSmith** â€” LangChain's evaluation and tracing platform
-- **Confident AI** â€” production AI evaluation platform
+- **DeepEval** ¡ª open-source LLM evaluation framework
+- **PromptFoo** ¡ª prompt testing and red teaming
+- **Braintrust** ¡ª evaluation and logging for LLM apps
+- **Maxim AI** ¡ª agent simulation and observability
+- **LangSmith** ¡ª LangChain's evaluation and tracing platform
+- **Confident AI** ¡ª production AI evaluation platform
 
 ---
 
 ## Notes & Limitations
 
 - This skill provides evaluation *methodology and guidance*, not direct code execution
-- Benchmark scores are time-sensitive â€” always check latest published leaderboards
+- Benchmark scores are time-sensitive ¡ª always check latest published leaderboards
 - For production safety evaluations, always involve your security team
 - Evaluation results should be reviewed by qualified ML engineers before deployment decisions
 
 ---
 
-*Built for AI teams who ship agents to production â€” not just demos.*
+*Built for AI teams who ship agents to production ¡ª not just demos.*
 *Author: @gechengling | version: "3.0.0"*
+
+---
+
+## Failure Mode ·ÖÀàÊ÷£¨2026°æ£©
+
+| Ê§°ÜÀà±ð | ×ÓÀàÐÍ | ¼ì²â·½·¨ | ÐÞ¸´·½Ïò | ·¢ÉúÆµÂÊ |
+|---------|--------|---------|---------|---------|
+| **¹¤¾ßµ÷ÓÃÊ§°Ü** | API³¬Ê±/ÏÞÁ÷ | ÈÕÖ¾ÖÐAPI´íÎóÂëÍ³¼Æ | ÖØÊÔ+ÍË±Ü²ßÂÔ | 22% |
+| **¹¤¾ßµ÷ÓÃÊ§°Ü** | ²ÎÊý¸ñÊ½´íÎó | ¶Ô±È¹¤¾ßschema¶¨Òå | SchemaÐÞÕý+ÀàÐÍÐ£Ñé | 15% |
+| **¹¤¾ßµ÷ÓÃÊ§°Ü** | ÈÏÖ¤Ê§Ð§£¨401/403£© | ¼ì²â401/403ÏìÓ¦ | ×Ô¶¯Ë¢ÐÂtoken | 8% |
+| **»Ã¾õÊä³ö** | ±àÔì¹¤¾ß·µ»ØÊý¾Ý | ¶Ô±ÈÔ­Ê¼¹¤¾ßÊä³ö | Ç¿ÖÆÒýÓÃÀ´Ô´ | 18% |
+| **»Ã¾õÊä³ö** | ´íÎóÍÆÀíÁ´Ìõ | ¼ì²éÍÆÀí²½ÖèÂß¼­ | CoT+×ÔÐ£Ñé | 12% |
+| **Ñ­»·/ËÀËø** | ÎÞÏÞÖØÊÔÑ­»· | ¼ì²âÖØ¸´µ÷ÓÃ£¨>5´Î£© | ×î´óÖØÊÔ´ÎÊýÉÏÏÞ | 10% |
+| **Ñ­»·/ËÀËø** | Ïà»¥µ÷ÓÃËÀËø | ¼ì²â»·ÐÎµ÷ÓÃÍ¼ | ³¬Ê±+ÈË¹¤½éÈë | 3% |
+| **ÉÏÏÂÎÄ¶ªÊ§** | ³¬TokenÏÞÖÆ½Ø¶Ï | ¼à¿ØÉÏÏÂÎÄ³¤¶È | ÕªÒªÑ¹Ëõ+Íâ²¿´æ´¢ | 7% |
+| **ÉÏÏÂÎÄ¶ªÊ§** | ¹Ø¼üÊÂÊµÒÅÍü | ¶Ô±ÈÔçÆÚ¶Ô»°ÊÂÊµ | ÏÔÊ½¼ÇÒä+¼ìË÷ | 5% |
+| **°²È«×è¶Ï** | Ãô¸Ð´Ê´¥·¢ | ¼ì²â°²È«¹ýÂËÆ÷ÈÕÖ¾ | Promptµ÷Õû+°×Ãûµ¥ | 4% |
+| **°²È«×è¶Ï** | ÄÚÈÝ²ßÂÔ¾Ü¾ø | ¼ì²â¾Ü¾øÏìÓ¦Ä£Ê½ | ÄÚÈÝ¸ÄÐ´+·Ö¼¶²ßÂÔ | 3% |
+| **Êý¾ÝÖÊÁ¿** | ¼ìË÷½á¹û²»Ïà¹Ø | ÆÀ¹ÀRAGÃüÖÐÂÊ | ²éÑ¯¸ÄÐ´+¶àÂ·¼ìË÷ | 14% |
+| **Êý¾ÝÖÊÁ¿** | Êý¾Ý¹ýÆÚ/´íÎó | ¶Ô±ÈÊý¾ÝÔ´Ê±¼ä´Á | Êý¾ÝÐÂÏÊ¶È¼ì²é | 6% |
+
+**Ê§°Ü¸ùÒò·ÖÎö£¨Top 3£©**£º
+1. **»Ã¾õÊä³ö**£¨¹²30%£©£ºLLMÔÚÎÞ¹¤¾ß/Êý¾ÝÖ§³ÅÊ±"ÄÔ²¹"ÐÅÏ¢ ¡ú ÐÞ¸´£ºÇ¿ÖÆ"ÎÞ¹¤¾ß²»»Ø´ð"+ ÒýÓÃÐ£Ñé
+2. **¹¤¾ßµ÷ÓÃÊ§°Ü**£¨¹²45%£©£ºAPI²»ÎÈ¶¨+²ÎÊý´íÎó ¡ú ÐÞ¸´£ºÖØÊÔ»úÖÆ+²ÎÊýÔ¤Ð£Ñé+Schema×Ô¶¯ÐÞÕý
+3. **Êý¾ÝÖÊÁ¿**£¨¹²20%£©£ºRAG¼ìË÷²»×¼ ¡ú ÐÞ¸´£º¶àÂ·¼ìË÷+²éÑ¯À©Õ¹+ÖØÅÅÐò
+
+**ÆÀ¹À¹¤¾ßÍÆ¼ö£¨2026£©**£º
+- **DeepEval**£º¿ªÔ´£¬Ö§³ÖCustomMetric£¬ÊÊºÏÑÐ·¢½×¶ÎÉî¶ÈÆÀ¹À£¨Python£©
+- **PromptFoo**£ººì¶Ó²âÊÔ+Prompt°æ±¾¶Ô±È£¬ÊÊºÏÉÏÏßÇ°Ñ¹Á¦²âÊÔ£¨Cloud/SDK£©
+- **MLflow + LangSmith**£ºÉú²ú×·×Ù+Ê§°Ü¾ÛÀà£¬ÊÊºÏÉÏÏßºó¼à¿Ø£¨Æ½Ì¨¼¯³É£©
+
+---
+
+
+*GitHub: https://github.com/gechengling/ai-agent-evaluator*
