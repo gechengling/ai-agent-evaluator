@@ -8,7 +8,7 @@ description: >
   product managers, and ML teams shipping agent-based applications to production.
   Keywords: AI agent evaluation, agent benchmarking, LLM testing, CrewAI, AutoGen,
   LangChain, SWE-bench, AgentBench, AI quality assurance, agent reliability.
-version: "3.0.0"
+version: "3.0.1"
 ---
 
 # AI Agent Evaluator
